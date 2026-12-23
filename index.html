@@ -2,67 +2,73 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aman Patil</title>
-<meta name="claude:search" content="Personal website and portfolio of Aman Patil, a software engineer and NYU computer science student. Visitors read what Aman is doing now, dated updates, projects with GitHub links, interests, experience and contact details. Deep oxblood and pink page that opens with a staircase drawing of a KV cache.">
+<meta name="claude:search" content="Personal website and portfolio of Aman Patil, a software engineer and NYU computer science student. Visitors read what Aman is doing now, dated updates, projects with GitHub links, interests, experience and contact details. Black, white and red page in a code-style font that opens with a KV cache diagram you can step through.">
 <meta name="description" content="Aman Patil: software engineer and M.S. Computer Science student at NYU Tandon, working on LLM inference and agentic AI.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Schibsted+Grotesk:wght@400;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff5f3,#1c070d);--ink:light-dark(#35091a,#ffe3dd);--soft:light-dark(#74414e,#d3a1a3);--line:light-dark(#e9c5c0,#53202d);--tint:light-dark(#ffd3cb,#3a101c);--bar:light-dark(#c9374a,#ff7c6e);
---deep:#4b0c20;--pink:#ffd3cb;--coral:#ff7c6e;--yel:#ffe45c}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#111,#f1f1f1);--soft:light-dark(#595959,#a8a8a8);--line:light-dark(#ddd,#333);--tint:light-dark(#f2f2f2,#171717);--band:light-dark(#d9d9d9,#262626);--bar:light-dark(#e0301e,#ff4b33);--grid:light-dark(#0000000d,#ffffff0d);
+--deep:#111;--pale:#fff;--block:#d6d6d6;--red:#ff4b33;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Schibsted Grotesk',system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
-h1{font-size:clamp(44px,6vw,52px);font-weight:800;line-height:1.05;letter-spacing:-.025em}
+h1{font-size:clamp(44px,6vw,52px);font-weight:800;line-height:1.05;letter-spacing:-.05em}
+h1,h2,h3,nav,time,.s,.stair,.bars,dd,dl.sk dt,.read{font-family:var(--mono)}dl.sk dd{font-family:'Schibsted Grotesk',system-ui,sans-serif}
 h2{font-size:clamp(32px,4vw,44px);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin-bottom:clamp(24px,3vw,40px)}
-h3{font-size:22px;line-height:1.2;font-weight:700}
+h3{font-size:19px;letter-spacing:-.03em;line-height:1.3;font-weight:700}
 p{max-width:64ch;text-wrap:pretty}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
-:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-small,.s{font-size:15px;color:var(--soft)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+small,.s{font-size:14px;color:var(--soft)}
 
-.hero{background:var(--deep);color:var(--pink);padding-top:0}
+.hero,.now,.foot{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px)!important;background-size:32px 32px!important}.hero,.foot{--grid:#ffffff14}
+.hero{background:var(--deep);color:var(--pale);padding-top:0}
 nav{display:flex;flex-wrap:wrap;column-gap:24px;padding-block:14px;margin-bottom:clamp(20px,4vw,56px)}
-nav a{padding:10px 0;font-size:16px;text-decoration:none}nav a:hover{text-decoration:underline}
+nav a{padding:10px 0;font-size:15px;text-decoration:none}nav a:hover{text-decoration:underline}
 .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
 .lead{font-size:clamp(18px,2vw,21px);line-height:1.45;margin:20px 0 28px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid currentColor;border-radius:4px;background:none;color:inherit;font-family:inherit;font-size:16px;font-weight:700;line-height:1;text-decoration:none;cursor:pointer}
-.btn.y{background:var(--yel);border-color:var(--yel);color:var(--deep)}.btn:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid currentColor;background:none;color:inherit;font-family:var(--mono);font-size:15px;font-weight:700;line-height:1;text-decoration:none;cursor:pointer}
+.btn.y{background:var(--red);border-color:var(--red);color:var(--deep)}.btn:hover{text-decoration:underline}
 .stair{container-type:inline-size}
 .stair li{display:flex;gap:.55cqw;margin-bottom:.55cqw;align-items:center}
-.stair i{flex:none;width:7.3cqw;height:7.3cqw;background:var(--coral)}
-.stair i.n{background:var(--yel)}
-.stair b{font-size:clamp(17px,4.6cqw,34px);line-height:1;font-weight:700;padding-left:1.4cqw;white-space:nowrap}
+.stair i{flex:none;width:7.3cqw;height:7.3cqw;background:var(--block)}
+.stair i.n{background:var(--red)}
+.stair b{font-size:clamp(15px,3.9cqw,28px);line-height:1;font-weight:700;padding-left:1.4cqw;white-space:nowrap}
 figcaption{margin-top:16px;font-size:15px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
 figcaption p{flex:1 1 260px}
-@media(prefers-reduced-motion:no-preference){.play li{animation:in .3s both;animation-delay:calc(var(--k)*.28s)}@keyframes in{from{opacity:0;transform:translateY(-8px)}}}
+.stair li.off{opacity:.16}.stair li.on b::after{content:"";display:inline-block;width:.55em;height:1em;margin-left:.3em;vertical-align:-.12em;background:var(--red)}
+@media(prefers-reduced-motion:no-preference){.stair li.on b::after{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}}
+.read{font-size:15px;margin-top:18px;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}.read label{flex:1 1 200px;display:flex;align-items:center;gap:12px}
+input[type=range]{flex:1;height:44px;margin:0;accent-color:var(--red);cursor:pointer}
+.repo{font-family:var(--mono);font-size:14px;overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#replay{display:none}}
 
-.now{background:var(--coral);color:#35091a}
+.now{background:var(--band)}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px)}
 .three p{margin-top:8px}
 .log li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px 32px;padding:22px 0;border-top:1px solid var(--line)}
-.log time{font-weight:700;font-size:20px}.log p{margin-top:4px}
+.log time{font-weight:700;font-size:16px}.log p{margin-top:4px}
 
 .work{background:var(--tint)}
 .p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,5vw,80px);padding-block:clamp(28px,4vw,48px);border-top:2px solid var(--ink)}
-.p h3{font-size:clamp(25px,2.8vw,32px);letter-spacing:-.015em}.p p{margin-top:12px}.p .btn{margin-top:20px}
-.bars li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:center;font-size:15px;margin-bottom:8px}
+.p h3{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.04em}.p p{margin-top:12px}.p .btn{margin-top:20px}
+.bars li{display:grid;grid-template-columns:11.5em minmax(0,1fr);gap:12px;align-items:center;font-size:14px;margin-bottom:8px}
 .bars span{display:flex;align-items:center;gap:8px;font-weight:700}
 .bars u{height:26px;background:var(--bar);opacity:.5}.bars .up u{opacity:1}
 .bars+p,.facts+p{font-size:15px;color:var(--soft)}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px;align-content:start}
-.facts dt{font-size:15px;order:2}.facts div{display:flex;flex-direction:column}.facts dd{font-size:clamp(32px,4vw,44px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.facts dt{font-size:15px;order:2}.facts div{display:flex;flex-direction:column}.facts dd{font-size:clamp(24px,2.7vw,36px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
 .more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,80px)}
 .more li{padding:20px 0;border-top:1px solid var(--line)}.more p{margin-top:6px}.more h3 a{display:inline-block;padding-block:4px}
 .end{margin-top:28px}
 .cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(32px,6vw,96px)}
 .job{margin-bottom:32px}.job ul{list-style:disc;padding-left:20px;margin-top:10px}.job li{margin-bottom:6px;max-width:62ch}
 dl.sk dt{font-weight:700;margin-top:18px}dl.sk dt:first-child{margin-top:0}
-.foot{background:var(--deep);color:var(--pink)}.foot h2{margin-bottom:16px}.foot .btns{margin:28px 0 48px}.foot small{color:inherit}
+.foot{background:var(--deep);color:var(--pale)}.foot h2{margin-bottom:16px}.foot .btns{margin:28px 0 48px}.foot small{color:inherit}
 @media(max-width:860px){.top,.p,.cols{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.more,.log li{grid-template-columns:minmax(0,1fr)}nav{column-gap:14px}nav a{font-size:15px}.facts dd{font-size:26px}.bars li{grid-template-columns:7.6em minmax(0,1fr)}}
+@media(max-width:560px){.more,.log li{grid-template-columns:minmax(0,1fr)}nav{column-gap:14px}nav a{font-size:14px}.facts dd{font-size:21px}.bars li{font-size:13px;grid-template-columns:9em minmax(0,1fr)}}
 </style></head><body>
 
 <header class="band hero" id="home">
@@ -72,7 +78,8 @@ dl.sk dt{font-weight:700;margin-top:18px}dl.sk dt:first-child{margin-top:0}
 <p class="lead">Software engineer and M.S. Computer Science student at NYU Tandon. I spent three years building regulatory reporting systems at Deutsche Bank. Now I work on LLM inference and agentic AI in New York.</p>
 <div class="btns"><a class="btn y" href="#projects">See projects</a><a class="btn" href="https://github.com/AmanPatil21">GitHub</a><a class="btn" href="https://www.linkedin.com/in/aman-patil-866174197/">LinkedIn</a></div></div>
 <figure><ol class="stair" id="stair" aria-label="Hi, I'm Aman. I'm learning to make models run faster."></ol>
-<figcaption><p>This is a KV cache. A language model writes one word at a time; the coral blocks are work it saved, so only the yellow one is new.</p><button class="btn" id="replay" type="button">Replay</button></figcaption></figure>
+<div class="read"><label for="step">Step<input id="step" type="range" min="1" max="8" value="8"></label><span id="out">reused 7, computed 1</span></div>
+<figcaption><p>This is a KV cache. A language model writes one word at a time; the gray blocks are work it saved, so only the red one is new.</p><button class="btn" id="replay" type="button">Replay</button></figcaption></figure>
 </div></header>
 
 <main>
@@ -98,14 +105,14 @@ dl.sk dt{font-weight:700;margin-top:18px}dl.sk dt:first-child{margin-top:0}
 <p>A 7.24-million-parameter GPT built from scratch in PyTorch. I measured where generation time goes, changed one thing at a time, and checked that every version still gave the same output.</p>
 <p>The surprise: a KV cache did less work on paper but ran slower on the GPU at first. Batching the attention heads made the biggest difference.</p>
 <p class="s">Python, PyTorch, CUDA, PyTorch Profiler</p>
-<a class="btn" href="https://github.com/AmanPatil21/gpt-language-model">View on GitHub</a></div>
+<p class="repo">AmanPatil21/gpt-language-model</p><a class="btn" href="https://github.com/AmanPatil21/gpt-language-model">View on GitHub</a></div>
 <div><h3 style="font-size:18px;margin-bottom:16px">Decode speed after each change</h3><ul class="bars" id="bars"></ul>
 <p>Each bar compares a change with the version before it, in its own benchmark, so they don’t multiply. Below 1x is slower.</p></div></article>
 
 <article class="p"><div><h3>IncidentGraph AI</h3>
 <p>Ask what caused an outage and an agent searches incident reports, postmortems and runbooks, then answers with its sources. It can only read, takes a limited number of steps, and has its citations checked.</p>
 <p class="s">Python, Gemini, LangChain, ChromaDB, FastAPI, Docker, AWS Lambda</p>
-<a class="btn" href="https://github.com/AmanPatil21/IncidentGraph-AI">View on GitHub</a></div>
+<p class="repo">AmanPatil21/IncidentGraph-AI</p><a class="btn" href="https://github.com/AmanPatil21/IncidentGraph-AI">View on GitHub</a></div>
 <div><dl class="facts"><div><dt>of test questions found the right document in the top 3, up from 86.7%</dt><dd>100%</dd></div><div><dt>of the code covered by pytest</dt><dd>93%</dd></div></dl>
 <p>Measured on a small synthetic set of 30 questions about fictional incidents.</p></div></article>
 
@@ -161,8 +168,12 @@ dl.sk dt{font-weight:700;margin-top:18px}dl.sk dt:first-child{margin-top:0}
 <script>{
 const words=["Hi,","I’m","Aman.","I’m learning","to make","models","run","faster."];
 const st=document.getElementById('stair');
-st.innerHTML=words.map((w,k)=>`<li style="--k:${k}">${'<i></i>'.repeat(k)}<i class="n"></i><b>${w}</b></li>`).join('');
-document.getElementById('replay').onclick=()=>{st.classList.remove('play');void st.offsetWidth;st.classList.add('play')};
+st.innerHTML=words.map((w,k)=>`<li>${'<i></i>'.repeat(k)}<i class="n"></i><b>${w}</b></li>`).join('');
+const step=document.getElementById('step'),out=document.getElementById('out');let timer;
+const show=n=>{step.value=n;[...st.children].forEach((li,k)=>{li.classList.toggle('off',k>=n);li.classList.toggle('on',k===n-1)});out.textContent=`reused ${n-1}, computed 1`};
+step.oninput=()=>{clearInterval(timer);show(+step.value)};
+document.getElementById('replay').onclick=()=>{clearInterval(timer);let n=1;show(n);timer=setInterval(()=>{show(++n);if(n>=words.length)clearInterval(timer)},450)};
+show(words.length);
 // Speedup vs the previous version, from the gpt-language-model README
 const steps=[["Dynamic KV cache",.85],["Static KV cache",.98],["Optimized masking",1.34],["Batched heads",2.31],["Fused QKV",1.08],["Efficient SDPA",1.19]];
 document.getElementById('bars').innerHTML=steps.map(([n,v])=>`<li class="${v>1?'up':''}">${n}<span><u style="width:${v/2.31*76}%"></u>${v.toFixed(2)}x</span></li>`).join('');
