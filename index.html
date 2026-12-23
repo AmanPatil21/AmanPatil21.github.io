@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aman Patil</title>
+<meta name="claude:search" content="Personal website and portfolio of Aman Patil, a software engineer and NYU computer science student. Visitors read what Aman is doing now, dated updates, projects with GitHub links, interests, experience and contact details. Deep oxblood and pink page that opens with a staircase drawing of a KV cache.">
+<meta name="description" content="Aman Patil: software engineer and M.S. Computer Science student at NYU Tandon, working on LLM inference and agentic AI.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff5f3,#1c070d);--ink:light-dark(#35091a,#ffe3dd);--soft:light-dark(#74414e,#d3a1a3);--line:light-dark(#e9c5c0,#53202d);--tint:light-dark(#ffd3cb,#3a101c);--bar:light-dark(#c9374a,#ff7c6e);
+--deep:#4b0c20;--pink:#ffd3cb;--coral:#ff7c6e;--yel:#ffe45c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Schibsted Grotesk',system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.band>*{max-width:1240px;margin-inline:auto}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1{font-size:clamp(44px,6vw,52px);font-weight:800;line-height:1.05;letter-spacing:-.025em}
+h2{font-size:clamp(32px,4vw,44px);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin-bottom:clamp(24px,3vw,40px)}
+h3{font-size:22px;line-height:1.2;font-weight:700}
+p{max-width:64ch;text-wrap:pretty}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+small,.s{font-size:15px;color:var(--soft)}
+
+.hero{background:var(--deep);color:var(--pink);padding-top:0}
+nav{display:flex;flex-wrap:wrap;column-gap:24px;padding-block:14px;margin-bottom:clamp(20px,4vw,56px)}
+nav a{padding:10px 0;font-size:16px;text-decoration:none}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
+.lead{font-size:clamp(18px,2vw,21px);line-height:1.45;margin:20px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid currentColor;border-radius:4px;background:none;color:inherit;font-family:inherit;font-size:16px;font-weight:700;line-height:1;text-decoration:none;cursor:pointer}
+.btn.y{background:var(--yel);border-color:var(--yel);color:var(--deep)}.btn:hover{text-decoration:underline}
+.stair{container-type:inline-size}
+.stair li{display:flex;gap:.55cqw;margin-bottom:.55cqw;align-items:center}
+.stair i{flex:none;width:7.3cqw;height:7.3cqw;background:var(--coral)}
+.stair i.n{background:var(--yel)}
+.stair b{font-size:clamp(17px,4.6cqw,34px);line-height:1;font-weight:700;padding-left:1.4cqw;white-space:nowrap}
+figcaption{margin-top:16px;font-size:15px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+figcaption p{flex:1 1 260px}
+@media(prefers-reduced-motion:no-preference){.play li{animation:in .3s both;animation-delay:calc(var(--k)*.28s)}@keyframes in{from{opacity:0;transform:translateY(-8px)}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#replay{display:none}}
+
+.now{background:var(--coral);color:#35091a}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(24px,4vw,56px)}
+.three p{margin-top:8px}
+.log li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px 32px;padding:22px 0;border-top:1px solid var(--line)}
+.log time{font-weight:700;font-size:20px}.log p{margin-top:4px}
+
+.work{background:var(--tint)}
+.p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,5vw,80px);padding-block:clamp(28px,4vw,48px);border-top:2px solid var(--ink)}
+.p h3{font-size:clamp(25px,2.8vw,32px);letter-spacing:-.015em}.p p{margin-top:12px}.p .btn{margin-top:20px}
+.bars li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;align-items:center;font-size:15px;margin-bottom:8px}
+.bars span{display:flex;align-items:center;gap:8px;font-weight:700}
+.bars u{height:26px;background:var(--bar);opacity:.5}.bars .up u{opacity:1}
+.bars+p,.facts+p{font-size:15px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px;align-content:start}
+.facts dt{font-size:15px;order:2}.facts div{display:flex;flex-direction:column}.facts dd{font-size:clamp(32px,4vw,44px);font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,80px)}
+.more li{padding:20px 0;border-top:1px solid var(--line)}.more p{margin-top:6px}.more h3 a{display:inline-block;padding-block:4px}
+.end{margin-top:28px}
+.cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px clamp(32px,6vw,96px)}
+.job{margin-bottom:32px}.job ul{list-style:disc;padding-left:20px;margin-top:10px}.job li{margin-bottom:6px;max-width:62ch}
+dl.sk dt{font-weight:700;margin-top:18px}dl.sk dt:first-child{margin-top:0}
+.foot{background:var(--deep);color:var(--pink)}.foot h2{margin-bottom:16px}.foot .btns{margin:28px 0 48px}.foot small{color:inherit}
+@media(max-width:860px){.top,.p,.cols{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.more,.log li{grid-template-columns:minmax(0,1fr)}nav{column-gap:14px}nav a{font-size:15px}.facts dd{font-size:26px}.bars li{grid-template-columns:7.6em minmax(0,1fr)}}
+</style></head><body>
+
+<header class="band hero" id="home">
+<nav aria-label="Main"><a href="#updates">Updates</a><a href="#projects">Projects</a><a href="#interests">Interests</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="top">
+<div><h1>Aman Patil</h1>
+<p class="lead">Software engineer and M.S. Computer Science student at NYU Tandon. I spent three years building regulatory reporting systems at Deutsche Bank. Now I work on LLM inference and agentic AI in New York.</p>
+<div class="btns"><a class="btn y" href="#projects">See projects</a><a class="btn" href="https://github.com/AmanPatil21">GitHub</a><a class="btn" href="https://www.linkedin.com/in/aman-patil-866174197/">LinkedIn</a></div></div>
+<figure><ol class="stair" id="stair" aria-label="Hi, I'm Aman. I'm learning to make models run faster."></ol>
+<figcaption><p>This is a KV cache. A language model writes one word at a time; the coral blocks are work it saved, so only the yellow one is new.</p><button class="btn" id="replay" type="button">Replay</button></figcaption></figure>
+</div></header>
+
+<main>
+<section class="band now" id="now"><h2>What I’m doing now</h2>
+<div class="three">
+<div><h3>Studying at NYU</h3><p>First year of my master’s, taking Design and Analysis of Algorithms, Computer Vision, and Foundations of Data Science. I graduate in May 2028.</p></div>
+<div><h3>Speeding up a GPT</h3><p>I wrote a small one from scratch in PyTorch, and I’m profiling and tuning how it generates text on a GPU.</p></div>
+<div><h3>Looking for summer 2027</h3><p>I want an internship in software engineering or AI engineering. Forward deployed roles interest me too, and I’m open to relocating.</p></div>
+</div></section>
+
+<section class="band" id="updates"><h2>Updates</h2>
+<ol class="log">
+<!-- NEW UPDATE: copy one <li>…</li>, paste it here at the top, change the date and text. -->
+<li><time datetime="2026-12">December 2026</time><div><h3>Memory-efficient attention is in</h3><p>I moved my GPT project to PyTorch’s built-in attention, which cut decode latency by 16%. <a href="https://github.com/AmanPatil21/gpt-language-model">See the benchmarks</a></p></div></li>
+<li><time datetime="2026-11">November 2026</time><div><h3>IncidentGraph AI reached AWS</h3><p>I packaged it with Docker and deployed it on AWS Lambda. The same month I started the GPT inference project.</p></div></li>
+<li><time datetime="2026-10">October 2026</time><div><h3>Started IncidentGraph AI</h3><p>An agent that investigates production incidents.</p></div></li>
+<li><time datetime="2026-09">September 2026</time><div><h3>Started at NYU Tandon</h3><p>I left Deutsche Bank after three years to begin my master’s in computer science.</p></div></li>
+<li><time datetime="2024">2024</time><div><h3>Published a paper at IEEE ICCCNT</h3><p>My team’s research on federated learning security for credit scoring came out. <a href="https://ieeexplore.ieee.org/document/10724119">Read it on IEEE Xplore</a></p></div></li>
+</ol></section>
+
+<section class="band work" id="projects"><h2>Projects</h2>
+<article class="p"><div><h3>GPT inference optimization</h3>
+<p>A 7.24-million-parameter GPT built from scratch in PyTorch. I measured where generation time goes, changed one thing at a time, and checked that every version still gave the same output.</p>
+<p>The surprise: a KV cache did less work on paper but ran slower on the GPU at first. Batching the attention heads made the biggest difference.</p>
+<p class="s">Python, PyTorch, CUDA, PyTorch Profiler</p>
+<a class="btn" href="https://github.com/AmanPatil21/gpt-language-model">View on GitHub</a></div>
+<div><h3 style="font-size:18px;margin-bottom:16px">Decode speed after each change</h3><ul class="bars" id="bars"></ul>
+<p>Each bar compares a change with the version before it, in its own benchmark, so they don’t multiply. Below 1x is slower.</p></div></article>
+
+<article class="p"><div><h3>IncidentGraph AI</h3>
+<p>Ask what caused an outage and an agent searches incident reports, postmortems and runbooks, then answers with its sources. It can only read, takes a limited number of steps, and has its citations checked.</p>
+<p class="s">Python, Gemini, LangChain, ChromaDB, FastAPI, Docker, AWS Lambda</p>
+<a class="btn" href="https://github.com/AmanPatil21/IncidentGraph-AI">View on GitHub</a></div>
+<div><dl class="facts"><div><dt>of test questions found the right document in the top 3, up from 86.7%</dt><dd>100%</dd></div><div><dt>of the code covered by pytest</dt><dd>93%</dd></div></dl>
+<p>Measured on a small synthetic set of 30 questions about fictional incidents.</p></div></article>
+
+<article class="p"><div><h3>Federated learning security for credit scoring</h3>
+<p>Banks can train a shared credit model without sharing customer data. I led a team of three testing what happens when some of those banks send bad updates, across nine simulated clients.</p>
+<p class="s">TensorFlow Federated, Keras, FedAvg</p>
+<a class="btn" href="https://ieeexplore.ieee.org/document/10724119">Read the paper</a></div>
+<div><dl class="facts"><div><dt>recall under label-flipping attacks</dt><dd>59% → 22%</dd></div><div><dt>precision under Byzantine attacks</dt><dd>70% → 29%</dd></div></dl></div></article>
+</section>
+
+<section class="band" id="more"><h2>Earlier projects</h2>
+<ul class="more">
+<li><h3><a href="https://github.com/AmanPatil21/HTTPServer">HTTP/1.1 server</a></h3><p>A web server written from the RFC 2616 spec, handling GET, POST, PUT, DELETE and HEAD.</p><p class="s">Python, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/Text-File-Compression-Decompression">Text file compression</a></h3><p>Lossless LZW compression for single files or whole folders.</p><p class="s">C, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/Image-File-Compression-Decompression">Image compression</a></h3><p>Compresses grayscale BMP images with the discrete cosine transform.</p><p class="s">C, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/Arbitrary-Precision-calculator">Arbitrary-precision calculator</a></h3><p>A command-line calculator for very long numbers, modelled on Unix bc.</p><p class="s">C, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/DBMS-Restaurant-Management-System">Restaurant management system</a></h3><p>A desktop app for orders, menus, staff and customers. Built with Anjali Dofe.</p><p class="s">Python, Tkinter, MySQL, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/Notflix">Notflix</a></h3><p>A video streaming site with search and saved watch progress. Built with Vivek Bhand.</p><p class="s">PHP, JavaScript, 2022</p></li>
+</ul><p class="end"><a href="https://github.com/AmanPatil21?tab=repositories">All my repositories on GitHub</a></p></section>
+
+<section class="band now" id="interests"><h2>What I’m interested in</h2>
+<div class="three">
+<div><h3>Making models fast</h3><p>KV caching, attention, GPU profiling, and why less computation doesn’t always mean less waiting.</p></div>
+<div><h3>Agents you can trust</h3><p>Tool calling with firm limits, answers that cite their evidence, and evaluations that catch mistakes.</p></div>
+<div><h3>Software that stays up</h3><p>Testing, release automation and incident response, plus keeping machine learning safe from bad data.</p></div>
+</div></section>
+
+<section class="band" id="experience"><h2>Experience and education</h2>
+<div class="cols"><div>
+<div class="job"><h3>Software Development Engineer II, Deutsche Bank</h3><p class="s">July 2023 to September 2026</p><ul>
+<li>Built regulatory reporting systems for CFO operations in 14 countries, cutting manual monitoring by about 75%.</li>
+<li>Automated releases, taking them from over 3 hours to 30–40 minutes.</li>
+<li>Wrote about 700 Playwright regression tests across four critical screens.</li>
+<li>Resolved production incidents, including restoring service during a P1 outage.</li></ul></div>
+<div class="job"><h3>Software Developer Intern, Deutsche Bank</h3><p class="s">May to July 2022</p><ul><li>Fine-tuned a BERT model to match resumes with job descriptions; HR used the tool to shortlist candidates.</li></ul></div>
+<div class="job"><h3>New York University, Tandon School of Engineering</h3><p class="s">M.S. in Computer Science, September 2026 to May 2028 (expected)</p></div>
+<div><h3>College of Engineering Pune (COEP)</h3><p class="s">B.Tech. in Computer Engineering, 2019 to 2023. CGPA 8.29/10</p></div>
+</div>
+<dl class="sk">
+<dt>Languages</dt><dd>Python, C++, Java, TypeScript, JavaScript, SQL</dd>
+<dt>Agentic AI</dt><dd>LangChain, tool calling, RAG, Gemini API, ChromaDB, embeddings, LLM evaluation</dd>
+<dt>Machine learning</dt><dd>PyTorch, Transformers, LLM inference, GPU profiling, TensorFlow Federated, Keras, BERT</dd>
+<dt>Systems</dt><dd>Linux, Docker, AWS Lambda, FastAPI, Spring Boot, Angular, Oracle PL/SQL, REST APIs, Git, TeamCity, JFrog Artifactory, UrbanCode Deploy</dd>
+<dt>Testing</dt><dd>pytest, Playwright, regression and API testing, performance benchmarking, memory profiling</dd>
+</dl></div></section>
+</main>
+
+<footer class="band foot" id="contact"><h2>Get in touch</h2>
+<p class="lead" style="margin:0">Email is the best way to reach me: <a href="mailto:ajp9254@nyu.edu">ajp9254@nyu.edu</a></p>
+<div class="btns"><a class="btn y" href="https://www.linkedin.com/in/aman-patil-866174197/">LinkedIn</a><a class="btn" href="https://github.com/AmanPatil21">GitHub</a></div>
+<small>Aman Patil, New York. Last updated December 2026.</small></footer>
+
+<script>{
+const words=["Hi,","I’m","Aman.","I’m learning","to make","models","run","faster."];
+const st=document.getElementById('stair');
+st.innerHTML=words.map((w,k)=>`<li style="--k:${k}">${'<i></i>'.repeat(k)}<i class="n"></i><b>${w}</b></li>`).join('');
+document.getElementById('replay').onclick=()=>{st.classList.remove('play');void st.offsetWidth;st.classList.add('play')};
+// Speedup vs the previous version, from the gpt-language-model README
+const steps=[["Dynamic KV cache",.85],["Static KV cache",.98],["Optimized masking",1.34],["Batched heads",2.31],["Fused QKV",1.08],["Efficient SDPA",1.19]];
+document.getElementById('bars').innerHTML=steps.map(([n,v])=>`<li class="${v>1?'up':''}">${n}<span><u style="width:${v/2.31*76}%"></u>${v.toFixed(2)}x</span></li>`).join('');
+}</script>
+</body></html>
