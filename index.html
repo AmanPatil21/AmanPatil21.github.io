@@ -75,7 +75,7 @@ dl.sk dt{font-weight:700;margin-top:18px}dl.sk dt:first-child{margin-top:0}
 <nav aria-label="Main"><a href="#updates">Updates</a><a href="#projects">Projects</a><a href="#interests">Interests</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
 <div class="top">
 <div><h1>Aman Patil</h1>
-<p class="lead">Software engineer and M.S. Computer Science student at NYU Tandon. I spent three years building regulatory reporting systems at Deutsche Bank. Now I work on LLM inference and agentic AI in New York.</p>
+<p class="lead">I’m a software engineer working on faster LLM inference and AI agents that show their evidence. I spent three years at Deutsche Bank building reporting systems that support 14 countries. Now I’m an M.S. Computer Science student at NYU Tandon, looking for a summer 2027 internship.</p>
 <div class="btns"><a class="btn y" href="#projects">See projects</a><a class="btn" href="https://github.com/AmanPatil21">GitHub</a><a class="btn" href="https://www.linkedin.com/in/aman-patil-866174197/">LinkedIn</a></div></div>
 <figure><ol class="stair" id="stair" aria-label="Hi, I'm Aman. I'm learning to make models run faster."></ol>
 <div class="read"><label for="step">Step<input id="step" type="range" min="1" max="8" value="8"></label><span id="out">reused 7, computed 1</span></div>
@@ -85,69 +85,70 @@ dl.sk dt{font-weight:700;margin-top:18px}dl.sk dt:first-child{margin-top:0}
 <main>
 <section class="band now" id="now"><h2>What I’m doing now</h2>
 <div class="three">
-<div><h3>Studying at NYU</h3><p>First year of my master’s, taking Design and Analysis of Algorithms, Computer Vision, and Foundations of Data Science. I graduate in May 2028.</p></div>
-<div><h3>Speeding up a GPT</h3><p>I wrote a small one from scratch in PyTorch, and I’m profiling and tuning how it generates text on a GPU.</p></div>
-<div><h3>Looking for summer 2027</h3><p>I want an internship in software engineering or AI engineering. Forward deployed roles interest me too, and I’m open to relocating.</p></div>
+<div><h3>Studying at NYU</h3><p>I’m in the first year of my master’s in computer science. My courses are Design and Analysis of Algorithms, Computer Vision, and Foundations of Data Science. I expect to graduate in May 2028.</p></div>
+<div><h3>Speeding up a GPT</h3><p>I built a small language model from scratch in PyTorch. Now I’m profiling it on a GPU to find what slows it down, and fixing one bottleneck at a time.</p></div>
+<div><h3>Looking for summer 2027</h3><p>I’m looking for a software or AI engineering internship, and I’m interested in forward deployed roles too. I bring three years of production experience and can relocate.</p></div>
 </div></section>
 
 <section class="band" id="updates"><h2>Updates</h2>
 <ol class="log">
 <!-- NEW UPDATE: copy one <li>…</li>, paste it here at the top, change the date and text. -->
-<li><time datetime="2026-12">December 2026</time><div><h3>Memory-efficient attention is in</h3><p>I moved my GPT project to PyTorch’s built-in attention, which cut decode latency by 16%. <a href="https://github.com/AmanPatil21/gpt-language-model">See the benchmarks</a></p></div></li>
-<li><time datetime="2026-11">November 2026</time><div><h3>IncidentGraph AI reached AWS</h3><p>I packaged it with Docker and deployed it on AWS Lambda. The same month I started the GPT inference project.</p></div></li>
-<li><time datetime="2026-10">October 2026</time><div><h3>Started IncidentGraph AI</h3><p>An agent that investigates production incidents.</p></div></li>
-<li><time datetime="2026-09">September 2026</time><div><h3>Started at NYU Tandon</h3><p>I left Deutsche Bank after three years to begin my master’s in computer science.</p></div></li>
-<li><time datetime="2024">2024</time><div><h3>Published a paper at IEEE ICCCNT</h3><p>My team’s research on federated learning security for credit scoring came out. <a href="https://ieeexplore.ieee.org/document/10724119">Read it on IEEE Xplore</a></p></div></li>
+<li><time datetime="2026-12">December 2026</time><div><h3>Cut GPT decode latency by another 16%</h3><p>I replaced my hand-written attention with PyTorch’s memory-efficient version. It also cut the time to read a prompt by 29%. <a href="https://github.com/AmanPatil21/gpt-language-model">See the benchmarks</a></p></div></li>
+<li><time datetime="2026-11">November 2026</time><div><h3>Deployed IncidentGraph AI to AWS Lambda</h3><p>It runs as a Docker container that costs almost nothing while idle. The same month, I started my GPT inference project.</p></div></li>
+<li><time datetime="2026-10">October 2026</time><div><h3>Started IncidentGraph AI</h3><p>I’m building an AI agent that helps engineers find out why a system failed.</p></div></li>
+<li><time datetime="2026-09">September 2026</time><div><h3>Started at NYU Tandon</h3><p>After three years at Deutsche Bank, I began my master’s in computer science to go deeper into AI and scalable systems.</p></div></li>
+<li><time datetime="2024">2024</time><div><h3>Published a paper at IEEE ICCCNT</h3><p>I led the three-person team behind it. We showed how a few bad participants can damage a shared credit scoring model. <a href="https://ieeexplore.ieee.org/document/10724119">Read it on IEEE Xplore</a></p></div></li>
 </ol></section>
 
 <section class="band work" id="projects"><h2>Projects</h2>
 <article class="p"><div><h3>GPT inference optimization</h3>
-<p>A 7.24-million-parameter GPT built from scratch in PyTorch. I measured where generation time goes, changed one thing at a time, and checked that every version still gave the same output.</p>
-<p>The surprise: a KV cache did less work on paper but ran slower on the GPU at first. Batching the attention heads made the biggest difference.</p>
+<p>I built a 7.24-million-parameter GPT from scratch in PyTorch, then made it generate text faster. I profiled each version on the GPU, fixed one bottleneck at a time, and checked that the results still matched.</p>
+<p>The biggest win was running all the attention heads as one batch, which made decoding 2.3x faster. The biggest surprise was the KV cache: it cut the computation but ran slower at first, because the overhead of many small GPU operations outweighed the savings.</p>
 <p class="s">Python, PyTorch, CUDA, PyTorch Profiler</p>
 <p class="repo">AmanPatil21/gpt-language-model</p><a class="btn" href="https://github.com/AmanPatil21/gpt-language-model">View on GitHub</a></div>
 <div><h3 style="font-size:18px;margin-bottom:16px">Decode speed after each change</h3><ul class="bars" id="bars"></ul>
 <p>Each bar compares a change with the version before it, in its own benchmark, so they don’t multiply. Below 1x is slower.</p></div></article>
 
 <article class="p"><div><h3>IncidentGraph AI</h3>
-<p>Ask what caused an outage and an agent searches incident reports, postmortems and runbooks, then answers with its sources. It can only read, takes a limited number of steps, and has its citations checked.</p>
+<p>When a system fails, the answer is often buried in old reports. Ask IncidentGraph what went wrong, and its agent searches incident reports, postmortems and runbooks, then explains the likely cause and names its sources.</p>
+<p>I gave it firm limits: it can’t change anything, it stops after a set number of steps, and it checks that every source it cites is one it actually retrieved.</p>
 <p class="s">Python, Gemini, LangChain, ChromaDB, FastAPI, Docker, AWS Lambda</p>
 <p class="repo">AmanPatil21/IncidentGraph-AI</p><a class="btn" href="https://github.com/AmanPatil21/IncidentGraph-AI">View on GitHub</a></div>
-<div><dl class="facts"><div><dt>of test questions found the right document in the top 3, up from 86.7%</dt><dd>100%</dd></div><div><dt>of the code covered by pytest</dt><dd>93%</dd></div></dl>
+<div><dl class="facts"><div><dt>of test questions had the right document in the top 3 results, up from 86.7%</dt><dd>100%</dd></div><div><dt>of the code covered by pytest</dt><dd>93%</dd></div></dl>
 <p>Measured on a small synthetic set of 30 questions about fictional incidents.</p></div></article>
 
 <article class="p"><div><h3>Federated learning security for credit scoring</h3>
-<p>Banks can train a shared credit model without sharing customer data. I led a team of three testing what happens when some of those banks send bad updates, across nine simulated clients.</p>
+<p>Federated learning lets banks train one credit model together without sharing customer data. But what if some of them cheat? I led a three-person team that attacked such a model in three ways, across nine simulated banks. Recall and precision fell sharply, which shows why these systems need defenses. Published at IEEE ICCCNT 2024.</p>
 <p class="s">TensorFlow Federated, Keras, FedAvg</p>
 <a class="btn" href="https://ieeexplore.ieee.org/document/10724119">Read the paper</a></div>
-<div><dl class="facts"><div><dt>recall under label-flipping attacks</dt><dd>59% → 22%</dd></div><div><dt>precision under Byzantine attacks</dt><dd>70% → 29%</dd></div></dl></div></article>
+<div><dl class="facts"><div><dt>recall when attackers flipped the training labels</dt><dd>59% → 22%</dd></div><div><dt>precision when attackers sent corrupted updates</dt><dd>70% → 29%</dd></div></dl></div></article>
 </section>
 
 <section class="band" id="more"><h2>Earlier projects</h2>
 <ul class="more">
-<li><h3><a href="https://github.com/AmanPatil21/HTTPServer">HTTP/1.1 server</a></h3><p>A web server written from the RFC 2616 spec, handling GET, POST, PUT, DELETE and HEAD.</p><p class="s">Python, 2021</p></li>
-<li><h3><a href="https://github.com/AmanPatil21/Text-File-Compression-Decompression">Text file compression</a></h3><p>Lossless LZW compression for single files or whole folders.</p><p class="s">C, 2021</p></li>
-<li><h3><a href="https://github.com/AmanPatil21/Image-File-Compression-Decompression">Image compression</a></h3><p>Compresses grayscale BMP images with the discrete cosine transform.</p><p class="s">C, 2021</p></li>
-<li><h3><a href="https://github.com/AmanPatil21/Arbitrary-Precision-calculator">Arbitrary-precision calculator</a></h3><p>A command-line calculator for very long numbers, modelled on Unix bc.</p><p class="s">C, 2021</p></li>
-<li><h3><a href="https://github.com/AmanPatil21/DBMS-Restaurant-Management-System">Restaurant management system</a></h3><p>A desktop app for orders, menus, staff and customers. Built with Anjali Dofe.</p><p class="s">Python, Tkinter, MySQL, 2021</p></li>
-<li><h3><a href="https://github.com/AmanPatil21/Notflix">Notflix</a></h3><p>A video streaming site with search and saved watch progress. Built with Vivek Bhand.</p><p class="s">PHP, JavaScript, 2022</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/HTTPServer">HTTP/1.1 server</a></h3><p>A working web server built on raw sockets from the RFC 2616 spec. It handles GET, POST, PUT, DELETE and HEAD, plus cookies and access logs.</p><p class="s">Python, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/Text-File-Compression-Decompression">Text file compression</a></h3><p>Shrinks single files or whole folders with LZW, the method behind GIF, and restores them with nothing lost.</p><p class="s">C, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/Image-File-Compression-Decompression">Image compression</a></h3><p>Compresses grayscale BMP images with the discrete cosine transform, the same idea JPEG is built on.</p><p class="s">C, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/Arbitrary-Precision-calculator">Arbitrary-precision calculator</a></h3><p>Does exact arithmetic on integers too long for normal number types, with brackets and operator precedence. Modelled on Unix bc.</p><p class="s">C, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/DBMS-Restaurant-Management-System">Restaurant management system</a></h3><p>A desktop app for orders, menus, staff and customers, with quick reports on sales and best-selling dishes. Built with Anjali Dofe.</p><p class="s">Python, Tkinter, MySQL, 2021</p></li>
+<li><h3><a href="https://github.com/AmanPatil21/Notflix">Notflix</a></h3><p>A Netflix-style streaming site with search that remembers where you stopped watching. Built with Vivek Bhand.</p><p class="s">PHP, JavaScript, 2022</p></li>
 </ul><p class="end"><a href="https://github.com/AmanPatil21?tab=repositories">All my repositories on GitHub</a></p></section>
 
 <section class="band now" id="interests"><h2>What I’m interested in</h2>
 <div class="three">
-<div><h3>Making models fast</h3><p>KV caching, attention, GPU profiling, and why less computation doesn’t always mean less waiting.</p></div>
-<div><h3>Agents you can trust</h3><p>Tool calling with firm limits, answers that cite their evidence, and evaluations that catch mistakes.</p></div>
-<div><h3>Software that stays up</h3><p>Testing, release automation and incident response, plus keeping machine learning safe from bad data.</p></div>
+<div><h3>Making models fast</h3><p>I like finding out where the time really goes on a GPU, and why doing less computation doesn’t always make a model faster.</p></div>
+<div><h3>Agents you can trust</h3><p>An agent should have firm limits, show where its answers come from, and be tested before anyone depends on it.</p></div>
+<div><h3>Software that stays up</h3><p>Good tests, quick releases, and systems that are easy to fix when something breaks in production.</p></div>
 </div></section>
 
 <section class="band" id="experience"><h2>Experience and education</h2>
 <div class="cols"><div>
 <div class="job"><h3>Software Development Engineer II, Deutsche Bank</h3><p class="s">July 2023 to September 2026</p><ul>
-<li>Built regulatory reporting systems for CFO operations in 14 countries, cutting manual monitoring by about 75%.</li>
-<li>Automated releases, taking them from over 3 hours to 30–40 minutes.</li>
-<li>Wrote about 700 Playwright regression tests across four critical screens.</li>
-<li>Resolved production incidents, including restoring service during a P1 outage.</li></ul></div>
-<div class="job"><h3>Software Developer Intern, Deutsche Bank</h3><p class="s">May to July 2022</p><ul><li>Fine-tuned a BERT model to match resumes with job descriptions; HR used the tool to shortlist candidates.</li></ul></div>
+<li>Built and ran regulatory reporting systems that support CFO operations in 14 countries, and cut manual monitoring work by about 75%. Used Java, Spring Boot, Angular and Oracle PL/SQL.</li>
+<li>Cut release time from more than 3 hours to 30–40 minutes by automating builds and production deployments.</li>
+<li>Made releases more reliable by writing about 700 automated Playwright tests for four critical screens, while helping move the app to newer Angular.</li>
+<li>Restored service during a P1 outage, and fixed production failures in Java, Tomcat and application deployments.</li></ul></div>
+<div class="job"><h3>Software Developer Intern, Deutsche Bank</h3><p class="s">May to July 2022</p><ul><li>Fine-tuned a BERT model that matches resumes to job descriptions. The HR team used the tool to shortlist candidates.</li></ul></div>
 <div class="job"><h3>New York University, Tandon School of Engineering</h3><p class="s">M.S. in Computer Science, September 2026 to May 2028 (expected)</p></div>
 <div><h3>College of Engineering Pune (COEP)</h3><p class="s">B.Tech. in Computer Engineering, 2019 to 2023</p></div>
 </div>
@@ -161,7 +162,7 @@ dl.sk dt{font-weight:700;margin-top:18px}dl.sk dt:first-child{margin-top:0}
 </main>
 
 <footer class="band foot" id="contact"><h2>Get in touch</h2>
-<p class="lead" style="margin:0">Email is the best way to reach me: <a href="mailto:ajp9254@nyu.edu">ajp9254@nyu.edu</a></p>
+<p class="lead" style="margin:0">Hiring for summer 2027, or want to talk about LLM inference or agents? Email me at <a href="mailto:ajp9254@nyu.edu">ajp9254@nyu.edu</a></p>
 <div class="btns"><a class="btn y" href="https://www.linkedin.com/in/aman-patil-866174197/">LinkedIn</a><a class="btn" href="https://github.com/AmanPatil21">GitHub</a></div>
 <small>Aman Patil, New York. Last updated December 2026.</small></footer>
 
